@@ -1,0 +1,25 @@
+---
+layout: default
+title: Skyplex Management Blog
+---
+<section class="hero-band">
+  <div class="wrap">
+    <h1>Skyplex Latest Articles</h1>
+    <p>Plain-English bookkeeping, payroll and tax-season tips for Northeast Ohio small business owners.</p>
+  </div>
+</section>
+<section class="wrap list">
+{% for post in site.posts %}
+  <a class="card" href="{{ post.url }}">
+    {% if post.image %}<img src="{{ post.image }}" alt="" loading="lazy" width="1200" height="630">{% endif %}
+    <div class="card-b">
+      <p class="meta">{{ post.date | date: "%B %-d, %Y" }}</p>
+      <h2>{{ post.title }}</h2>
+      <p>{{ post.description }}</p>
+      <span class="more">Read the article &rarr;</span>
+    </div>
+  </a>
+{% else %}
+  <p>New articles are on the way.</p>
+{% endfor %}
+</section>
