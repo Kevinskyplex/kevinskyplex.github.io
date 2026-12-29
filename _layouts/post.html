@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="wrap post">
+  <p class="crumbs"><a href="/">&larr; All articles</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{{ page.date | date: "%B %-d, %Y" }} &middot; Skyplex Management, Richfield, OH</p>
+  {% if page.image %}<img class="hero" src="{{ page.image }}" alt="{{ page.title | escape }}" width="1200" height="630">{% endif %}
+  <div class="post-body">
+{{ content }}
+  </div>
+  {% unless content contains "book-a-call" %}
+  <aside class="cta">
+    <h2>Not sure where your books stand?</h2>
+    <p>Book a free 20-minute call. We'll run a free QuickBooks Health Scan and show you what's missing, miscategorized or out of balance.</p>
+    <a class="btn" href="https://www.skyplexmanagement.com/book-a-call?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign={{ page.slug }}">Book your free call</a>
+  </aside>
+  {% endunless %}
+</article>
