@@ -6,41 +6,78 @@
 {% seo %}
 {% feed_meta %}
 <link rel="icon" href="{{ site.logo }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<header class="site-head">
-  <div class="wrap head-in">
-    <a class="brand" href="https://www.skyplexmanagement.com/"><img src="{{ site.logo }}" alt="Skyplex Management" width="200" height="56"></a>
-    <nav class="nav">
-      <a href="https://www.skyplexmanagement.com/services">Services</a>
-      <a href="https://www.skyplexmanagement.com/areas-we-serve">Areas We Serve</a>
-      <a href="/">Blog</a>
-      <a href="https://www.skyplexmanagement.com/about">About</a>
-      <a class="btn" href="https://www.skyplexmanagement.com/book-a-call?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=blog-header">Book a Free Call</a>
+{% assign m = "https://www.skyplexmanagement.com" %}
+<header class="sx-head">
+  <div class="wrap sx-util">
+    <a class="sx-call" href="tel:+14405340030">Call Us: (440) 534-0030</a>
+    <a class="sx-portal" href="https://portal.skyplexmanagement.com/login">Portal Log In Here</a>
+  </div>
+  <div class="wrap sx-main">
+    <a class="brand" href="{{ m }}/"><img src="{{ site.logo }}" alt="Skyplex Management" width="160" height="45"></a>
+    <input type="checkbox" id="sx-menu" class="sx-toggle" aria-label="Open menu">
+    <label for="sx-menu" class="sx-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="sx-nav" aria-label="Main menu">
+      <ul>
+        <li class="has-sub"><a href="{{ m }}/services">Services</a>
+          <ul>
+            <li><a href="{{ m }}/services/bookkeeping">Small Business Bookkeeping</a></li>
+            <li><a href="{{ m }}/services/payroll-service">Payroll Service</a></li>
+            <li><a href="{{ m }}/services/business-advisory-services">Business Advisory</a></li>
+            <li><a href="{{ m }}/services/small-business-accounting-services">Small Business Accounting</a></li>
+            <li><a href="{{ m }}/services/tax-prep-services">Tax Preparation</a></li>
+          </ul></li>
+        <li class="has-sub"><a href="{{ m }}/industries">Industries</a>
+          <ul>
+            <li><a href="{{ m }}/industries/contractors">Contractors</a></li>
+            <li><a href="{{ m }}/industries/real-estate">Real Estate</a></li>
+            <li><a href="{{ m }}/industries/professional-services">Law Firms &amp; Professional Services</a></li>
+            <li><a href="{{ m }}/industries/cpa-firms">CPA Firms</a></li>
+            <li><a href="{{ m }}/industries/manufacturing-distribution">Manufacturing &amp; Distribution</a></li>
+            <li><a href="{{ m }}/industries/health-wellness">Doctors, Health &amp; Wellness</a></li>
+          </ul></li>
+        <li class="has-sub"><a href="{{ m }}/areas-we-serve">Areas We Serve</a>
+          <ul>
+            <li><a href="{{ m }}/areas-we-serve/cleveland">Cleveland</a></li>
+            <li><a href="{{ m }}/areas-we-serve/akron">Akron</a></li>
+            <li><a href="{{ m }}/areas-we-serve/canton">Canton</a></li>
+            <li><a href="{{ m }}/areas-we-serve/medina">Medina</a></li>
+            <li><a href="{{ m }}/areas-we-serve/hudson-twinsburg">Hudson &amp; Twinsburg</a></li>
+            <li><a href="{{ m }}/areas-we-serve/strongsville-brecksville">Strongsville &amp; Brecksville</a></li>
+            <li><a href="{{ m }}/areas-we-serve/mentor-lake-county">Mentor &amp; Lake County</a></li>
+            <li><a href="{{ m }}/areas-we-serve/lorain-elyria">Lorain &amp; Elyria</a></li>
+          </ul></li>
+        <li><a href="{{ m }}/about">About Us</a></li>
+        <li class="has-sub sx-on"><a href="{{ m }}/skyplex-latest-articles">More</a>
+          <ul>
+            <li><a href="{{ m }}/faq">FAQ</a></li>
+            <li><a href="{{ m }}/skyplex-latest-articles">Skyplex Latest Articles</a></li>
+            <li><a href="{{ m }}/social-media-latest-posts">Social Media Latest Posts</a></li>
+            <li><a href="{{ m }}/resource-library">Resource Library</a></li>
+            <li><a href="{{ m }}/read-reviews">Read Reviews</a></li>
+            <li><a href="{{ m }}/post-a-review">Post a Review</a></li>
+          </ul></li>
+        <li><a href="{{ m }}/contact-us">Contact Us</a></li>
+        <li class="sx-cta"><a href="{{ m }}/book-a-call?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=blog-header">Book a Free Call</a></li>
+      </ul>
     </nav>
   </div>
 </header>
 <main>
 {{ content }}
 </main>
-<footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <img src="{{ site.logo }}" alt="Skyplex Management" width="160" height="45" class="foot-logo">
-      <p>Bookkeeping and payroll for Northeast Ohio small businesses. Locally owned in Richfield, OH.</p>
-      <p><a href="tel:4405340030">(440) 534-0030</a></p>
-    </div>
-    <div class="foot-links">
-      <a href="https://www.skyplexmanagement.com/services/bookkeeping">Small Business Bookkeeping</a>
-      <a href="https://www.skyplexmanagement.com/industries">Industries</a>
-      <a href="https://www.skyplexmanagement.com/areas-we-serve">Areas We Serve</a>
-      <a href="https://www.skyplexmanagement.com/contact-us">Contact Us</a>
-      <a href="https://portal.skyplexmanagement.com/login">Client Portal</a>
-      <a href="https://www.linkedin.com/company/skyplex-management-llc/">LinkedIn</a>
-    </div>
+<footer class="sx-foot">
+  <div class="wrap sx-foot-in">
+    <p class="sx-flinks"><a href="{{ m }}/">Home</a> | <a href="{{ m }}/about">About</a> | <a href="{{ m }}/services">Services</a> | <a href="{{ m }}/contact-us">Contact</a> | <a href="{{ m }}/privacy-policy">Privacy Policy</a></p>
+    <p class="sx-social"><a href="https://www.facebook.com/Skyplex-Management-LLC-374942769667847/">Facebook</a> · <a href="https://www.linkedin.com/company/skyplex-management-llc/">LinkedIn</a> · <a href="https://g.page/skyplex-management-llc">Google</a> · <a href="https://www.instagram.com/skyplexmanagement/">Instagram</a></p>
+    <p class="sx-nap"><strong>Skyplex Management LLC</strong> · 4020 Kinross Lakes Parkway, Suite 110, Richfield, OH 44286 · <a href="tel:+14405340030">(440) 534-0030</a> · Mon–Fri 8am–5pm<br>Small business bookkeeping, payroll and accounting for Northeast Ohio and clients nationwide.</p>
   </div>
-  <div class="wrap copy">&copy; {{ site.time | date: "%Y" }} Skyplex Management LLC. This blog is general information, not tax or legal advice for your business.</div>
+  <div class="wrap copy">&copy; {{ site.time | date: "%Y" }} Skyplex Management. All rights reserved. Articles are general information, not tax or legal advice for your business.</div>
 </footer>
 </body>
 </html>
