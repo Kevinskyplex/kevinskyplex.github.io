@@ -3,13 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
+{% assign st = page.seo_title | default: site.data.seo_titles[page.slug] %}
+{% unless st %}{% assign st = page.title | default: site.title %}{% if st.size > 50 %}{% assign st = st | split: ": " | first %}{% endif %}{% endunless %}
+<title>{{ st | escape }}{% if st.size < 51 %} | Skyplex{% endif %}</title>
+{% seo title=false %}
 {% feed_meta %}
 <link rel="icon" href="{{ site.logo }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+<!-- Google Analytics (same property as the main site) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-66JLD9DD9X"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-66JLD9DD9X');
+</script>
+<!-- Meta Pixel (same pixel as the main site) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1242730173730209');
+fbq('track', 'PageView');
+</script>
 </head>
 <body>
 {% assign m = "https://www.skyplexmanagement.com" %}
@@ -30,7 +51,7 @@
             <li><a href="{{ m }}/services/payroll-service">Payroll Service</a></li>
             <li><a href="{{ m }}/services/business-advisory-services">Business Advisory</a></li>
             <li><a href="{{ m }}/services/small-business-accounting-services">Small Business Accounting</a></li>
-            <li><a href="{{ m }}/services/tax-prep-services">Tax Preparation</a></li>
+            <li><a href="{{ m }}/services/tax-prep-services">Tax-Ready Books</a></li>
           </ul></li>
         <li class="has-sub"><a href="{{ m }}/industries">Industries</a>
           <ul>
@@ -74,7 +95,7 @@
 <footer class="sx-foot">
   <div class="wrap sx-foot-in">
     <p class="sx-flinks"><a href="{{ m }}/">Home</a> | <a href="{{ m }}/about">About</a> | <a href="{{ m }}/services">Services</a> | <a href="{{ m }}/contact-us">Contact</a> | <a href="{{ m }}/privacy-policy">Privacy Policy</a></p>
-    <p class="sx-social"><a href="https://www.facebook.com/Skyplex-Management-LLC-374942769667847/">Facebook</a> · <a href="https://www.linkedin.com/company/skyplex-management-llc/">LinkedIn</a> · <a href="https://g.page/skyplex-management-llc">Google</a> · <a href="https://www.instagram.com/skyplexmanagement/">Instagram</a></p>
+    <p class="sx-social"><a href="https://www.facebook.com/skyplexmanagement">Facebook</a> · <a href="https://www.linkedin.com/company/skyplex-management-llc/">LinkedIn</a> · <a href="https://g.page/skyplex-management-llc">Google</a> · <a href="https://www.instagram.com/skyplexmanagement/">Instagram</a></p>
     <p class="sx-nap"><strong>Skyplex Management LLC</strong> · 4020 Kinross Lakes Parkway, Suite 110, Richfield, OH 44286 · <a href="tel:+14405340030">(440) 534-0030</a> · Mon–Fri 8am–5pm<br>Small business bookkeeping, payroll and accounting for Northeast Ohio and clients nationwide.</p>
   </div>
   <div class="wrap copy">&copy; {{ site.time | date: "%Y" }} Skyplex Management. All rights reserved. Articles are general information, not tax or legal advice for your business.</div>
