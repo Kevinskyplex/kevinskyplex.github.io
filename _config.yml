@@ -1,0 +1,22 @@
+title: Skyplex Management Blog
+description: Plain-English bookkeeping, payroll and small business tips for Northeast Ohio owners, from Skyplex Management in Richfield, OH.
+url: "https://kevinskyplex.github.io"
+baseurl: ""
+lang: en-US
+timezone: America/New_York
+permalink: /:title/
+future: false
+markdown: kramdown
+logo: "https://static.mywebsites360.com/ec919c1c44614ee491c48d74ea7328e1/i/c0d123c395cf4c29a373054f235e2361/1/5feFb8zhrk/logo.png"
+author: Skyplex Management
+social:
+  name: Skyplex Management
+  links:
+    - https://www.skyplexmanagement.com
+    - https://www.linkedin.com/company/skyplex-management-llc/
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+exclude:
+  - README.md
