@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="icon" href="{{ site.logo }}">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="https://www.skyplexmanagement.com/"><img src="{{ site.logo }}" alt="Skyplex Management" width="200" height="56"></a>
+    <nav class="nav">
+      <a href="https://www.skyplexmanagement.com/services">Services</a>
+      <a href="https://www.skyplexmanagement.com/areas-we-serve">Areas We Serve</a>
+      <a href="/">Blog</a>
+      <a href="https://www.skyplexmanagement.com/about">About</a>
+      <a class="btn" href="https://www.skyplexmanagement.com/book-a-call?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=blog-header">Book a Free Call</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <img src="{{ site.logo }}" alt="Skyplex Management" width="160" height="45" class="foot-logo">
+      <p>Bookkeeping and payroll for Northeast Ohio small businesses. Locally owned in Richfield, OH.</p>
+      <p><a href="tel:4405340030">(440) 534-0030</a></p>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.skyplexmanagement.com/services/bookkeeping">Small Business Bookkeeping</a>
+      <a href="https://www.skyplexmanagement.com/industries">Industries</a>
+      <a href="https://www.skyplexmanagement.com/areas-we-serve">Areas We Serve</a>
+      <a href="https://www.skyplexmanagement.com/contact-us">Contact Us</a>
+      <a href="https://portal.skyplexmanagement.com/login">Client Portal</a>
+      <a href="https://www.linkedin.com/company/skyplex-management-llc/">LinkedIn</a>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; {{ site.time | date: "%Y" }} Skyplex Management LLC. This blog is general information, not tax or legal advice for your business.</div>
+</footer>
+</body>
+</html>
