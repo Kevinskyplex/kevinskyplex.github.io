@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /social.json
+---
+{% assign items = "" | split: "" %}{% for p in site.data.social %}{% assign items = items | push: p[1] %}{% endfor %}{% assign items = items | sort: "date" | reverse %}{{ items | jsonify }}
