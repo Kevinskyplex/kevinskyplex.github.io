@@ -1,6 +1,6 @@
 ---
 title: "Year-End Bookkeeping Checklist for Akron Small Businesses (2026)"
-description: "A plain-English year-end checklist for Akron and Summit County small businesses: reconciling, the new $2,000 1099 rule, Akron city tax, OH|TAX and key 2027 deadlines."
+description: "Year-end checklist for Akron and Summit County small businesses: reconciling, the new $2,000 1099 rule, Akron city tax and key 2027 deadlines."
 image: "https://lh3.googleusercontent.com/d/1W7ncKN_7iWCG0eP_nzrbpjim0AG9eyZy"
 date: 2026-12-15 07:00:00 -0500
 ---
