@@ -66,4 +66,6 @@ If any of those sound familiar, January will be a lot easier if you start in Dec
 
 Skyplex is a QuickBooks bookkeeping firm in Richfield, serving Hudson, Twinsburg and the rest of Northeast Ohio. Months or years behind? We clean it up first, then keep you current every month, with payroll if you need it. Learn more on our [small business bookkeeping page](https://www.skyplexmanagement.com/services/bookkeeping), our [Hudson and Twinsburg page](https://www.skyplexmanagement.com/areas-we-serve/hudson-twinsburg), or see how we work with [contractors](https://www.skyplexmanagement.com/industries/contractors).
 
-**Not sure how far behind you are?** [Book a free 20-minute call and get a free QuickBooks Health Scan](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-22-blog-catch-up-hudson). We'll tell you honestly what you need.
+**Not sure how far behind you are?** Book a free 20-minute call and get a free QuickBooks Health Scan. We'll tell you honestly what you need.
+
+[Book your free QuickBooks Health Scan + 20-minute call](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-22-blog-catch-up-hudson)
