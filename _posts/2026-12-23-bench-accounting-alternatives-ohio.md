@@ -37,7 +37,7 @@ Good if you have the time and like the numbers. Many owners start here. The most
 
 ### 3. A local bookkeeper who works in QuickBooks
 
-Good if you want someone who knows Ohio and answers the phone. Ohio is unusual: most cities charge their own income tax, and the rules can change. For example, in December 2026, businesses that file their city net profit tax through the state moved to the new OH|TAX system. A local bookkeeper keeps track of changes like that for you.
+Good if you want someone who knows Ohio and answers the phone. Ohio is unusual: most cities charge their own income tax, and the rules can change. For example, in December 2026, businesses that file their city net profit tax through the state moved to the new OH&#124;TAX system. A local bookkeeper keeps track of changes like that for you.
 
 ## What to look for in any bookkeeper
 
