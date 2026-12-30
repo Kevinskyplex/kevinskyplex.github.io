@@ -62,4 +62,6 @@ Timing matters this year. 1099-NEC forms are due February 1, 2027, and for 2026 
 
 Skyplex is a QuickBooks bookkeeping firm in Richfield, Ohio. We've supported 100+ companies since 2018, across Akron, Cleveland, Hudson, Medina and the rest of Northeast Ohio. You get a real person, plain-English monthly reports, and payroll if you need it. If your books are behind, we clean them up first. See our [small business bookkeeping services](https://www.skyplexmanagement.com/services/bookkeeping) and the [areas we serve](https://www.skyplexmanagement.com/areas-we-serve).
 
-**Thinking about switching?** [Book a free 20-minute call and get a free QuickBooks Health Scan](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-23-blog-bench-alternatives). We'll tell you honestly what you need.
+**Thinking about switching?** Book a free 20-minute call and get a free QuickBooks Health Scan. We'll tell you honestly what you need.
+
+[Book your free QuickBooks Health Scan + 20-minute call](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-23-blog-bench-alternatives)
