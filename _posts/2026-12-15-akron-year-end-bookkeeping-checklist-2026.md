@@ -70,4 +70,6 @@ Three yeses means you're in good shape. A no on any of them means it's worth get
 
 Skyplex Management is a bookkeeping firm in Richfield, about 20 minutes from downtown Akron. Our QuickBooks ProAdvisors work with contractors, real estate businesses, professional firms and other small businesses across [Akron and Summit County](https://www.skyplexmanagement.com/areas-we-serve/akron). We handle [monthly bookkeeping](https://www.skyplexmanagement.com/services/bookkeeping), catch-up books and year-end cleanup, with payroll available for our bookkeeping clients.
 
-[Book a free 20-minute call](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-15-akron-year-end) and we'll run a free QuickBooks Health Scan on your file, so you know exactly where your books stand before tax season.
+Book a free 20-minute call and we'll run a free QuickBooks Health Scan on your file, so you know exactly where your books stand before tax season.
+
+[Book your free QuickBooks Health Scan + 20-minute call](https://www.skyplexmanagement.com/book-a-call?utm_source=blog&utm_medium=organic&utm_campaign=2026-12-15-akron-year-end)
