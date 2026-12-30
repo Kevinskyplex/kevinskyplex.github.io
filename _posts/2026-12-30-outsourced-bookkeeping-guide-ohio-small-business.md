@@ -54,7 +54,7 @@ Bookkeeping isn't tax filing. Your bookkeeper keeps the books right all year, an
 
 ## An Ohio detail: local taxes need clean local books
 
-Ohio is one of the few states where cities tax business profit. Many Northeast Ohio cities have the Regional Income Tax Agency (RITA), based in Brecksville, collect that tax for them. Businesses that chose to file their city net profit tax through the state moved to Ohio's new OH|TAX system on December 7, 2026. Either way, the return starts with an accurate net profit number from your books.
+Ohio is one of the few states where cities tax business profit. Many Northeast Ohio cities have the Regional Income Tax Agency (RITA), based in Brecksville, collect that tax for them. Businesses that chose to file their city net profit tax through the state moved to Ohio's new OH&#124;TAX system on December 7, 2026. Either way, the return starts with an accurate net profit number from your books.
 
 If your business works in more than one city, clean books also show where the work happened. That makes city filings much easier for your CPA.
 
