@@ -1,11 +1,15 @@
 ---
 layout: default
 ---
-<article class="wrap post">
+<article>
+  <div class="hero-band">
+    <h1>{{ page.title | replace: "-", "-&#8288;" }}</h1>
+    <p class="meta">{{ page.date | date: "%B %-d, %Y" }} &middot; Skyplex Management, Richfield, OH</p>
+  </div>
+  <div class="wrap post">
   <p class="crumbs"><a href="https://www.skyplexmanagement.com/skyplex-latest-articles">&larr; All articles</a></p>
-  <h1>{{ page.title }}</h1>
-  <p class="meta">{{ page.date | date: "%B %-d, %Y" }} &middot; Skyplex Management, Richfield, OH</p>
-  {% if page.image %}<img class="hero" src="{{ page.image }}" alt="{{ page.title | escape }}" width="1200" height="630">{% endif %}
+  {% comment %} The title-card image repeats the banner, so it only shows when a post sets show_image: true. It is still used for cards and social sharing. {% endcomment %}
+  {% if page.image and page.show_image %}<img class="hero" src="{{ page.image }}" alt="{{ page.title | escape }}" width="1200" height="630">{% endif %}
   <div class="post-body">
 {{ content }}
   </div>
@@ -16,4 +20,5 @@ layout: default
     <a class="btn" href="https://www.skyplexmanagement.com/book-a-call?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign={{ page.slug }}">Book your free call</a>
   </aside>
   {% endunless %}
+  </div>
 </article>
