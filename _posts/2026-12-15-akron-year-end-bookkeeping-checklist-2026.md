@@ -30,7 +30,7 @@ Two things don't change:
 - You still need a W-9 on file for every contractor you pay, so you have the right name and tax ID.
 - The deadline is tight. For 2026 payments, 1099-NECs and W-2s are due **Monday, February 1, 2027**, because January 31 falls on a Sunday.
 
-Ohio also wants copies. W-2s and 1099s with Ohio tax withheld are uploaded to the state through OH|TAX eServices by the same February 1, 2027 date.
+Ohio also wants copies. W-2s and 1099s with Ohio tax withheld are uploaded to the state through OH&#124;TAX eServices by the same February 1, 2027 date.
 
 ## 4. Check your Akron city income tax setup
 
@@ -42,7 +42,7 @@ Before year-end, confirm that:
 - Employees who moved, or started working from home in another city, are set up for the right city.
 - Your business has a plan for its own net profit tax return.
 
-**New this month:** if your business opted to file its municipal net profit tax through the State of Ohio, those accounts moved from the Ohio Business Gateway to the new OH|TAX system on December 7, 2026. Set up your OH|TAX login before your next filing, and make sure whoever files for you has access too.
+**New this month:** if your business opted to file its municipal net profit tax through the State of Ohio, those accounts moved from the Ohio Business Gateway to the new OH&#124;TAX system on December 7, 2026. Set up your OH&#124;TAX login before your next filing, and make sure whoever files for you has access too.
 
 ## 5. Chase unpaid invoices or write them off
 
